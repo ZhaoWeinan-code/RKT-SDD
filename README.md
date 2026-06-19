@@ -1,4 +1,4 @@
-# [Transferable Relational Defect Knowledge for Sparse-Sample Domain Adaptation in Surface Defect Detection]
+# Transferable Relational Defect Knowledge for Sparse-Sample Domain Adaptation in Surface Defect Detection
 
 > **📌 Repository Status Notice**
 > This repository is currently undergoing final code cleaning and de-privatization. Thank you for your patience!
@@ -8,7 +8,7 @@
 
 ## 📝 Introduction
 
-This is the official implementation of the paper: **"[Transferable Relational Defect Knowledge for Sparse-Sample Domain Adaptation in Surface Defect Detection]"**.
+This is the official implementation of the paper: **"Transferable Relational Defect Knowledge for Sparse-Sample Domain Adaptation in Surface Defect Detection"**.
 
 This project proposes a novel RKT-SDD model for Sparse-Sample Domain Adaptation for Surface Defect Detection.
 
